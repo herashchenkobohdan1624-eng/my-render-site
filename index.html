@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфоліо Богдана Геращенка">
+  <title>Портфоліо Богдана Геращенка</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Богдан Геращенко</h1>
+    <nav aria-label="Головне меню">
+      <ul>
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#projects">Проєкти</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" type="button">Змінити тему</button>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>Про мене</h2>
+      <img src="avatar.svg" alt="Синій кружок з ініціалами БГ" width="120" height="120">
+      <p>Я вивчаю веброзробку: HTML, CSS, JavaScript та Git.</p>
+    </section>
+    <section id="projects">
+      <h2>Проєкти</h2>
+      <label for="search-input">Пошук проєктів</label>
+      <input type="search" id="search-input" placeholder="Наприклад, JavaScript">
+      <div class="projects-container" id="projects-container"></div>
+    </section>
+    <section id="contacts">
+      <h2>Контакти</h2>
+      <p><a href="https://github.com/herashchenkobohdan1624-eng">Мій GitHub</a></p>
+      <button id="open-modal" type="button">Контакти</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Богдан Геращенко</p>
+  </footer>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Форма зв'язку">
+    <div class="modal-content">
+      <button id="close-modal" type="button">Закрити</button>
+      <form id="contact-form">
+        <label for="user-name">Ваше ім'я</label>
+        <input type="text" id="user-name" placeholder="Наприклад, Олена">
+        <button type="submit">Надіслати</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
