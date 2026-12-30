@@ -16,9 +16,12 @@ function createProjectCard(project) {
 }
 
 const container = document.querySelector('#projects-container');
+const counter = document.querySelector('#projects-count');
 
 function renderProjects(list) {
   if (!container) return;
+
+  if (counter) counter.textContent = `Знайдено: ${list.length}`;
 
   if (list.length === 0) {
     container.innerHTML = '<p class="empty">Нічого не знайдено</p>';
